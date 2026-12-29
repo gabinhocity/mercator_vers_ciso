@@ -197,6 +197,10 @@ Pendant les essais, trois points demandaient de l'attention sur un Mercator déj
 - Une machine mise à la corbeille dans GLPI était annoncée comme supprimée dans Mercator.
 - Les fournisseurs de GLPI ne sont pas repris. Les prestataires se saisissent dans Mercator.
 
+## Tutoriel
+
+[GLPI, Mercator et CISO Assistant : saisir son inventaire une seule fois](https://www.gabinhocity.eu/synchroniser-glpi-mercator-ciso-assistant/) (en ligne à partir du 31 décembre 2026).
+
 ## Projet associé
 
 [Export Mercator](https://github.com/gabinhocity/export_mercator) sauvegarde la cartographie pour la consulter hors ligne.
